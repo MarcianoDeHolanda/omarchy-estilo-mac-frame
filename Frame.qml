@@ -1,3 +1,5 @@
+pragma ComponentBehavior: Bound
+
 import QtQuick
 import QtQuick.Shapes
 import Quickshell
@@ -13,7 +15,7 @@ Item {
   property var manifest: null
   property string activeTheme: ""
 
-  readonly property var bar: shell ? shell.bar : null
+  readonly property var bar: shell?.bar ?? null
   readonly property int frameWidth: 5
   readonly property string barBackground: shell?.barConfig?.background ?? ""
   readonly property color barColor: Commons.Color.bar.background
